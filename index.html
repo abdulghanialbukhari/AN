@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kumpulan Asbabun Nuzul (Sebab Turunnya Ayat) Al-Quran berdasarkan kitab karya Imam Jalaludin As-Suyuti. Dilengkapi teks Arab, terjemahan, dan tafsir lengkap.">
+    
+    <title>Asbabun Nuzul Online Digital - Online Ensiklopedia & Terjemahan Perkata</title>
+    <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyfoVMn4zjdNsdMwmVSwY4kQ1nVz_30bNv44Kw2wexb9d0x0gWVdrk820gBLtnB6jed7xyDkyhmbvOLMXcIy7Cg5QG2Bp-qzxE01grimOOKeVsF5kN7N6yWK8KfsiAZJHdF93XM2gL_bfIXAspFkWF6TaHIHTHyVt4NIT8z4bvfTQ0IDbDCOS82oumIjIb/s16000/favicon-32x32.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: 'var(--primary-color)',
+                        secondary: 'var(--secondary-color)',
+                        accent: 'var(--accent-color)',
+                        background: 'var(--bg-color)',
+                        surface: 'var(--card-bg)',
+                        text: 'var(--text-color)',
+                        muted: 'var(--text-muted)'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        arabic: ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-text transition-colors duration-300 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800" id="navbar">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20 group-hover:shadow-emerald-500/30 transition-all duration-300">
+                        <i class="fa-solid fa-book-quran text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-lg leading-tight bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-500">
+                            Asbabun Nuzul
+                        </h1>
+                        <p class="text-[10px] text-muted font-medium tracking-wider uppercase">Online Encyclopedia</p>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-primary bg-primary/5">Beranda</a>
+                    <a href="fitur.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Fitur</a>
+                    <a href="biografi.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Biografi</a>
+                    <a href="privacy.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Privasi</a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <button id="theme-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon text-sm" id="theme-icon"></i>
+                    </button>
+
+                    <button id="mobile-menu-btn" class="md:hidden w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all">
+                        <i class="fa-solid fa-bars text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-4 py-4 flex flex-col gap-2">
+                <a href="index.html" class="px-4 py-3 rounded-lg text-sm font-medium text-primary bg-primary/5">Beranda</a>
+                <a href="fitur.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Fitur</a>
+                <a href="biografi.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Biografi</a>
+                <a href="privacy.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Kebijakan Privasi</a>
+                <div class="pt-2 mt-2 border-t border-gray-100 dark:border-gray-800">
+                    <a href="terms.html" class="px-4 py-2 block text-xs text-muted hover:text-primary">Terms of Use</a>
+                    <a href="disclaimer.html" class="px-4 py-2 block text-xs text-muted hover:text-primary">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 pb-16 min-h-screen">
+        <div class="container mx-auto px-4">
+            
+            <div id="ad-placeholder-home-top"></div>
+
+            <div class="main-title text-center mb-10">
+                <h1 class="text-3xl md:text-4xl font-bold mb-4">Kitab Asbabun Nuzul</h1>
+                <p class="text-muted text-lg mb-6">Karya Imam Jalaludin As-Suyuti. Pilih surah untuk melihat daftar ayat dan sebab turunnya.</p>
+                <a href="https://dn790003.ca.archive.org/0/items/asbabunnuzul/Asbabun%20Nuzul_text.pdf" 
+                   id="download-pdf-btn" 
+                   class="btn-download inline-flex items-center gap-2" 
+                   target="_blank">
+                   <i class="fa-solid fa-file-pdf"></i> Download PDF Kitab
+                </a>
+
+                <div class="search-wrapper mt-8 max-w-2xl mx-auto relative">
+                    <input type="text" id="main-search-input" class="w-full px-5 py-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm focus:ring-2 focus:ring-primary/50 outline-none transition-all" placeholder="Cari Nama Surah, Nomor Ayat, atau Kata Kunci dalam Riwayat...">
+                    <i class="fa-solid fa-search absolute right-5 top-1/2 -translate-y-1/2 text-muted"></i>
+                </div>
+            </div>
+
+            <div id="search-results-container" class="hidden mb-10">
+                <div id="search-results-surah-section" class="hidden mb-8">
+                    <h3 class="search-section-title text-xl font-bold mb-4">Hasil Pencarian Surah</h3>
+                    <div id="search-results-surah-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+                </div>
+
+                <div id="search-results-content-section" class="hidden">
+                    <h3 class="search-section-title text-xl font-bold mb-4">Hasil Pencarian Ayat & Riwayat</h3>
+                    <div id="search-results-content-list" class="space-y-4"></div>
+                </div>
+
+                <div id="search-no-results" class="hidden text-center py-10">
+                    <p class="text-muted">Tidak ditemukan hasil yang cocok.</p>
+                </div>
+            </div>
+
+            <div id="surah-list">
+                </div>
+            
+            <div id="ad-placeholder-home-bottom"></div>
+
+            <div id="verse-details-page" class="hidden">
+                <a id="back-button" class="back-link inline-flex items-center gap-2 text-primary hover:underline cursor-pointer mb-6">
+                    <i class="fa-solid fa-arrow-left"></i> Kembali ke Daftar Surah
+                </a>
+                
+                <div id="ad-placeholder-ayat-before-info"></div>
+
+                <div id="surah-info-box" class="surah-info-box mb-8">
+                </div>
+
+                <div id="ad-placeholder-ayat-after-info"></div>
+
+                <div class="verse-layout flex flex-col lg:flex-row gap-6">
+                    <div id="verse-list-sidebar" class="lg:w-1/4">
+                    </div>
+
+                    <div id="verse-content-area" class="lg:w-3/4">
+                        <div class="verse-item-placeholder p-10 text-center bg-gray-50 dark:bg-gray-800 rounded-xl border border-dashed border-gray-300 dark:border-gray-700">
+                            <p class="text-muted">Pilih ayat dari daftar di samping untuk melihat detail dan Asbabun Nuzul-nya.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <div id="clipboard-toast" class="fixed bottom-5 right-5 bg-gray-800 text-white px-6 py-3 rounded-lg shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 z-50">
+        Link telah disalin!
+    </div>
+
+    <div id="copy-modal-backdrop" class="fixed inset-0 bg-black/50 z-[60] hidden backdrop-blur-sm"></div>
+    <div id="copy-modal-content" class="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white dark:bg-gray-800 rounded-2xl shadow-2xl z-[70] w-full max-w-md hidden p-6 border border-gray-100 dark:border-gray-700">
+        <div class="flex justify-between items-center mb-6">
+            <h3 id="copy-modal-title" class="text-xl font-bold">Copy Teks</h3>
+            <button id="copy-modal-close" class="text-muted hover:text-red-500 transition-colors">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+        </div>
+        <div class="space-y-6">
+            <p class="text-sm text-muted">Pilih komponen yang ingin Anda salin ke clipboard:</p>
+            <div class="copy-options-group">
+                <strong class="block mb-2 text-sm font-semibold">Tampilan Teks Arab:</strong>
+                <div class="space-y-2">
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="radio" name="arabic-style" id="copy-arabic-full" checked class="text-primary focus:ring-primary"> 
+                        <span class="text-sm">Teks Arab (Full)</span>
+                    </label>
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="radio" name="arabic-style" id="copy-wbw" class="text-primary focus:ring-primary"> 
+                        <span class="text-sm">Teks Arab (Per Kata)</span>
+                    </label>
+                </div>
+            </div>
+            <div class="copy-options-group">
+                <strong class="block mb-2 text-sm font-semibold">Tampilan Terjemahan:</strong>
+                <div class="space-y-2">
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="radio" name="translation-style" id="copy-selected-tafsir" checked class="text-primary focus:ring-primary"> 
+                        <span class="text-sm">Tafsir Terpilih (Saat ini)</span>
+                    </label>
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="radio" name="translation-style" id="copy-all-tafsirs" class="text-primary focus:ring-primary"> 
+                        <span class="text-sm">Semua Tafsir</span>
+                    </label>
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="radio" name="translation-style" id="copy-no-tafsir" class="text-primary focus:ring-primary"> 
+                        <span class="text-sm">Tanpa Tafsir</span>
+                    </label>
+                </div>
+            </div>
+            <div class="copy-options-group">
+                <strong class="block mb-2 text-sm font-semibold">Data Tambahan:</strong>
+                <label class="flex items-center gap-2 cursor-pointer">
+                    <input type="checkbox" id="copy-asbab" checked class="rounded text-primary focus:ring-primary"> 
+                    <span class="text-sm">Sertakan Asbabun Nuzul</span>
+                </label>
+            </div>
+        </div>
+        <div class="mt-8 pt-4 border-t border-gray-100 dark:border-gray-700">
+            <button id="copy-modal-confirm" class="w-full py-3 bg-primary hover:bg-emerald-700 text-white rounded-xl font-medium transition-colors shadow-lg shadow-primary/20">
+                Salin Teks
+            </button>
+        </div>
+    </div>
+
+    <footer class="bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 pt-16 pb-8 transition-colors duration-300">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-2 space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20">
+                            <i class="fa-solid fa-book-quran text-lg"></i>
+                        </div>
+                        <span class="font-bold text-xl tracking-tight">Asbabun Nuzul</span>
+                    </div>
+                    <p class="text-muted leading-relaxed max-w-sm">
+                        Platform online digital komprehensif untuk memahami konteks turunnya ayat-ayat suci Al-Qur'an dengan referensi terpercaya karya Imam Jalaludin As-Suyuti.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-50 dark:bg-gray-800 flex items-center justify-center text-muted hover:bg-emerald-500 hover:text-white transition-all duration-300"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-50 dark:bg-gray-800 flex items-center justify-center text-muted hover:bg-blue-500 hover:text-white transition-all duration-300"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-text">Navigasi</h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-muted hover:text-primary transition-colors">Beranda</a></li>
+                        <li><a href="fitur.html" class="text-muted hover:text-primary transition-colors">Fitur & Teknologi</a></li>
+                        <li><a href="biografi.html" class="text-muted hover:text-primary transition-colors">Biografi Mufassir</a></li>
+                        <li><a href="privacy.html" class="text-muted hover:text-primary transition-colors">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-text">Dukungan</h4>
+                    <p class="text-muted mb-4 text-sm">Bantu kami mengembangkan platform ini agar tetap gratis.</p>
+                    <a href="https://trakteer.id/duniadalamberita/tip" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-[#be1e2d] hover:bg-[#a01825] text-white rounded-xl font-medium transition-all w-full justify-center shadow-lg shadow-red-500/20">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Traktir Kopi</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-100 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted">
+                <p>&copy; 2026 Asbabun Nuzul Online Digital. All rights reserved.</p>
+                <div class="flex gap-6 flex-wrap justify-center">
+                    <a href="privacy.html" class="hover:text-primary transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-primary transition-colors">Terms of Use</a>
+                    <a href="disclaimer.html" class="hover:text-primary transition-colors">Disclaimer</a>
+                    <a href="cookies.html" class="hover:text-primary transition-colors">Cookies Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/surah-info-data.js" defer></script> 
+    <script src="js/quran-metadata.js" defer></script>
+    <script src="js/asbabun-nuzul-data.js" defer></script> 
+    
+    <script src="js/data/tafsir-kemenag.js" defer></script>
+    <script src="js/data/tafsir-jalalayn.js" defer></script>
+    <script src="js/data/tafsir-muntakhab.js" defer></script>
+    <script src="js/data/tafsir-sabiq.js" defer></script>
+    <script src="js/data/tafsir-kingfahd.js" defer></script>
+    
+    <script src="js/config.js" defer></script>
+    <script src="js/ad-injector.js" defer></script> 
+    <script src="js/script.js" defer></script>
+    
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const downloadBtn = document.getElementById('download-pdf-btn');
+        let clickCount = 0;
+        const url1 = 'https://www.effectivegatecpm.com/fcn4ievwa?key=bcbc16546436b7552e3779df0c689753';
+        
+        if (downloadBtn) {
+            downloadBtn.addEventListener('click', function(event) {
+                if (clickCount === 0) {
+                    event.preventDefault(); 
+                    window.open(url1, '_blank'); 
+                    clickCount = 1; 
+                } else {
+                    clickCount = 0; 
+                }
+            });
+        }
+    });
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VKTLXN9ZY"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-3VKTLXN9ZY');
+    </script>
+</body>
+</html>

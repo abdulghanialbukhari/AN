@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penafian (Disclaimer) - Asbabun Nuzul Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: 'var(--primary-color)',
+                        secondary: 'var(--secondary-color)',
+                        background: 'var(--bg-color)',
+                        surface: 'var(--card-bg)',
+                        text: 'var(--text-color)',
+                        muted: 'var(--text-muted)'
+                    },
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-text transition-colors duration-300 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800" id="navbar">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20 group-hover:shadow-emerald-500/30 transition-all duration-300">
+                        <i class="fa-solid fa-book-quran text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-lg leading-tight bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-500">
+                            Asbabun Nuzul
+                        </h1>
+                        <p class="text-[10px] text-muted font-medium tracking-wider uppercase">Digital Encyclopedia</p>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Beranda</a>
+                    <a href="fitur.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Fitur</a>
+                    <a href="biografi.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Biografi</a>
+                    <a href="privacy.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Privasi</a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <button id="theme-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon text-sm" id="theme-icon"></i>
+                    </button>
+                    <button id="mobile-menu-btn" class="md:hidden w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all">
+                        <i class="fa-solid fa-bars text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-4 py-4 flex flex-col gap-2">
+                <a href="index.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Beranda</a>
+                <a href="fitur.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Fitur</a>
+                <a href="biografi.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Biografi</a>
+                <a href="privacy.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Kebijakan Privasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 pb-16 min-h-screen">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="bg-surface border border-gray-100 dark:border-gray-800 rounded-2xl p-8 md:p-12 shadow-sm">
+                
+                <h1 class="text-3xl font-bold mb-2 text-primary">Penafian (Disclaimer)</h1>
+                <p class="text-muted mb-8 text-sm">Penting: Informasi untuk tujuan pendidikan umum.</p>
+
+                <div class="space-y-8 text-text leading-relaxed">
+                    
+                    <section>
+                        <h2 class="text-xl font-bold mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">A. STATUS PENGEMBANGAN & AKURASI</h2>
+                        <div class="mb-4">
+                            <h3 class="font-bold text-lg mb-2">1. Inisiatif Akademis (Non-Fatwa)</h3>
+                            <p class="text-muted">Website ini adalah inisiatif mahasiswa/akademisi dan <strong>bukan</strong> lembaga fatwa resmi. Kami berfungsi sebagai "Indeks Digital" untuk memudahkan akses kitab.</p>
+                        </div>
+                        <div class="mb-4">
+                            <h3 class="font-bold text-lg mb-2">2. Potensi Human Error</h3>
+                            <p class="text-muted">Meskipun telah melalui verifikasi, kesalahan digital (typo, bug rendering font Arab) mungkin terjadi. <strong>WAJIB</strong> bagi pengguna untuk memverifikasi keraguan dengan merujuk ke Mushaf Al-Qur'an cetak.</p>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-bold mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">B. BATASAN TANGGUNG JAWAB</h2>
+                        <ul class="list-disc pl-5 space-y-3 text-muted">
+                            <li><strong>Layanan "As-Is":</strong> Tidak ada jaminan website bebas gangguan server atau bug.</li>
+                            <li><strong>Iklan Pihak Ketiga:</strong> Kami <strong>TIDAK MEMILIKI KENDALI</strong> atas materi iklan (Adsterra). Segala keputusan mengklik iklan adalah tanggung jawab penuh Anda.</li>
+                            <li><strong>Tautan Eksternal:</strong> Kami tidak bertanggung jawab atas isi situs web lain yang ditautkan dari sini.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-bold mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">C. PERMINTAAN KOREKSI</h2>
+                        <p class="text-muted mb-4">Kami sangat terbuka terhadap koreksi. Jika menemukan kesalahan teks Arab atau terjemahan, harap lapor segera:</p>
+                        <a href="https://trakteer.id/duniadalamberita/tip" class="inline-flex items-center gap-2 text-primary font-bold bg-primary/10 px-4 py-2 rounded-lg hover:bg-primary/20 transition-colors">
+                            <i class="fa-solid fa-triangle-exclamation"></i> Laporkan Kesalahan
+                        </a>
+                    </section>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 py-8 text-center">
+        <div class="flex justify-center gap-6 text-sm font-medium mb-4">
+            <a href="privacy.html" class="text-muted hover:text-primary">Privacy</a>
+            <a href="terms.html" class="text-muted hover:text-primary">Terms</a>
+            <a href="disclaimer.html" class="text-primary hover:underline">Disclaimer</a>
+            <a href="cookies.html" class="text-muted hover:text-primary">Cookies</a>
+        </div>
+        <p class="text-muted text-xs">&copy; 2026 Asbabun Nuzul Digital.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

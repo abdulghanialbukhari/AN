@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biografi Imam As-Suyuthi - Asbabun Nuzul Digital</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: 'var(--primary-color)',
+                        secondary: 'var(--secondary-color)',
+                        accent: 'var(--accent-color)',
+                        background: 'var(--bg-color)',
+                        surface: 'var(--card-bg)',
+                        text: 'var(--text-color)',
+                        muted: 'var(--text-muted)'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        arabic: ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Styling khusus untuk superscript footnote agar rapi */
+        sup a {
+            color: var(--primary-color);
+            font-weight: bold;
+            text-decoration: none;
+            margin-left: 2px;
+        }
+        sup a:hover {
+            text-decoration: underline;
+        }
+        /* Styling list footnote di bawah */
+        .footnote-list li {
+            margin-bottom: 8px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            word-break: break-all; /* Agar link panjang tidak merusak layout mobile */
+        }
+        .footnote-list a {
+            color: var(--primary-color);
+        }
+        .footnote-list a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="bg-background text-text transition-colors duration-300 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800" id="navbar">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20 group-hover:shadow-emerald-500/30 transition-all duration-300">
+                        <i class="fa-solid fa-book-quran text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-lg leading-tight bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-500">
+                            Asbabun Nuzul
+                        </h1>
+                        <p class="text-[10px] text-muted font-medium tracking-wider uppercase">Digital Encyclopedia</p>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Beranda</a>
+                    <a href="fitur.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Fitur</a>
+                    <a href="biografi.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-primary bg-primary/5">Biografi</a>
+                    <a href="privacy.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Privasi</a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <button id="theme-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon text-sm" id="theme-icon"></i>
+                    </button>
+
+                    <button id="mobile-menu-btn" class="md:hidden w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all">
+                        <i class="fa-solid fa-bars text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-4 py-4 flex flex-col gap-2">
+                <a href="index.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Beranda</a>
+                <a href="fitur.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Fitur</a>
+                <a href="biografi.html" class="px-4 py-3 rounded-lg text-sm font-medium text-primary bg-primary/5">Biografi</a>
+                <a href="privacy.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Kebijakan Privasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 pb-16 min-h-screen">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <a href="index.html" class="inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-primary mb-6 transition-colors">
+                <i class="fa-solid fa-arrow-left"></i> Kembali ke Halaman Utama
+            </a>
+
+            <div class="bg-surface border border-gray-100 dark:border-gray-800 rounded-2xl p-8 md:p-12 shadow-sm">
+                
+                <h1 class="text-3xl md:text-4xl font-bold mb-6 text-primary leading-tight">Biografi Al-Hafiz Jalaluddin As-Suyuthi</h1>
+                <p class="text-lg text-muted mb-8 font-serif italic border-l-4 border-primary pl-4">Polymath, Mujaddid, dan Realitas Keilmuan Era Mamluk (849 H/1445 M – 911 H/1505 M)</p>
+
+                <div class="space-y-6 text-text leading-relaxed text-justify">
+                    
+                    <h2 class="text-xl font-bold mt-8 mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">Bagian I: Pendahuluan: Sang Polymath Terakhir Era Mamluk</h2>
+                    <p>Pada abad ke-15 Masehi (abad ke-9 Hijriyah), Kairo di bawah pemerintahan Kesultanan Mamluk telah mengukuhkan dirinya sebagai pusat keilmuan Islam Sunni yang tak tertandingi.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Setelah kejatuhan Baghdad, Kairo menjadi benteng pelestarian dan pengembangan tradisi intelektual, menjadi magnet bagi para ahli Hadis, Fiqh, dan Tafsir. Dalam lanskap akademis yang dinamis inilah lahir seorang figur yang kelak akan mewakili puncak sekaligus penutup dari tradisi ulama polymath (ahli dalam banyak bidang) ensiklopedis era pra-modern: Imam Jalaluddin As-Suyuthi.</p>
+                    <p>Dikenal sebagai seorang mujtahid (ahli hukum independen)<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup>, mujaddid (pembaharu) abad kesepuluh Hijriyah<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup>, seorang Al-Hafiz dalam ilmu Hadis<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup>, sejarawan<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup>, dan ahli filologi<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup>, As-Suyuthi adalah sebuah fenomena intelektual. Produktivitasnya dalam menulis hampir tidak memiliki tandingan dalam sejarah Islam, dengan jumlah karya yang diperkirakan mencapai ratusan.<sup><a href="#fn-4" title="Lihat catatan kaki 4">4</a></sup></p>
+                    <p>Biografi ini akan menelusuri perjalanan hidup As-Suyuthi secara ketat kronologis, dari seorang anak yatim yang ajaib (prodigy) di Kairo hingga menjadi ulama paling terkenal dan kontroversial di zamannya. Laporan ini akan memetakan dualitas yang mendefinisikan dirinya: seorang sarjana dengan ambisi intelektual yang tak terbatas—yang secara terbuka berdoa di dekat Ka'bah untuk mencapai level tertinggi dalam Fiqh dan Hadis<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup>—sekaligus seorang figur yang sangat sensitif terhadap kritik.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Dualitas ini pada akhirnya memuncak pada keputusannya untuk melakukan 'uzlah (pengasingan diri) total dari masyarakat, mendedikasikan sisa hidupnya untuk menulis dalam kesendirian.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></p>
+
+                    <h2 class="text-xl font-bold mt-8 mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">Bagian II: Kelahiran, Keluarga, dan Masa Pertumbuhan (849 H / 1445 M)</h2>
+                    
+                    <h3 class="font-bold text-lg mb-2 text-primary">Nasab, Nama, dan Identitas</h3>
+                    <p>Imam As-Suyuthi lahir dengan nama lengkap Abu Al-Fadl 'Abdurrahman bin Kamal al-Din Abi Bakr bin Muhammad bin Sabiq al-Din, Jalaluddin al-Misri al-Suyuthi al-Shafi'i al-Ash'ari.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Ia lebih dikenal dengan laqab (julukan kehormatan) Jalaluddin (Kebesaran Agama) dan nisba (julukan berdasarkan asal) Al-Suyuthi. Ia dilahirkan di Kairo, Mesir, pada bulan Rajab 849 H.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Berbagai sumber Masehi menempatkan tanggal ini antara 3 Oktober 1445 M<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> dan 11 Oktober 1445 M.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup></p>
+                    <p>Latar belakang keluarganya mencerminkan karakter kosmopolitan Kesultanan Mamluk. Ayahnya berasal dari keturunan Persia<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup>, sementara ibunya adalah seorang Turki<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup>, yang memberinya koneksi ke lingkaran elite Mamluk. Leluhur dari pihak ayahnya dilaporkan berasal dari "al-Khudayriyya" di Baghdad<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup>, sebelum akhirnya pindah ke kota Asyut (Asyut) di Mesir Hulu. Dari kota inilah nisba "Al-Suyuthi" (orang Asyut) berasal.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup></p>
+                    <p>Ayah As-Suyuthi, Abu Bakar bin Muhammad (dikenal sebagai Kamal al-Din), bukanlah orang sembarangan. Ia adalah seorang ulama terkemuka, pernah menjabat sebagai Qadi (hakim) di Asyut<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup>, dan merupakan seorang pengajar hukum Syafi'i di Masjid dan Khanqah (pondok Sufi) bergengsi, Shaykhu, di Kairo.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> As-Suyuthi sendiri, dalam otobiografinya, mencatat bahwa di antara para leluhurnya, hanya ayahnya yang "mengabdi sungguh-sungguh terhadap ilmu".<sup><a href="#fn-15" title="Lihat catatan kaki 15">15</a></sup></p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Masa Kanak-kanak Ajaib dan Status Yatim</h3>
+                    <p>Lingkungan akademis yang ideal ini terguncang ketika ayah As-Suyuthi wafat pada malam Senin, 5 Safar 855 H.<sup><a href="#fn-7" title="Lihat catatan kaki 7">7</a></sup> Saat itu, As-Suyuthi baru berusia 5 tahun 7 bulan<sup><a href="#fn-11" title="Lihat catatan kaki 11">11</a></sup>, atau "5 atau 6 tahun".<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Sejak saat itu, ia dibesarkan sebagai anak yatim di Kairo.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Namun, statusnya sebagai "yatim" bukanlah sebuah kisah kemiskinan atau penelantaran. Sebaliknya, ini adalah kisah tentang privilese akademis yang terjamin.</p>
+                    <p>Sebelum wafat, ayahnya yang melihat potensi besar pada putranya telah mengatur masa depan intelektualnya. Ia menunjuk salah satu ulama terbesar pada masa itu, Imam Kamal bin Hammam (Kamal al-Din ibn al-Humam), seorang ahli fiqh Hanafi terkemuka, sebagai wali As-Suyuthi.<sup><a href="#fn-7" title="Lihat catatan kaki 7">7</a></sup> Dengan demikian, As-Suyuthi muda bukanlah orang luar; ia adalah bagian integral dari elite intelektual Kairo sejak lahir. Status yatimnya justru mempercepat integrasinya ke dalam jaringan ulama tertinggi di kota itu.</p>
+                    <p>Kecerdasannya yang luar biasa segera terlihat. Sebelum menginjak usia delapan tahun, As-Suyuthi telah berhasil menghafal seluruh Al-Quran (Hafiz).<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Setelah itu, ia tidak berhenti. Ia langsung melanjutkan dengan menghafal kitab-kitab matan (mutun)—teks-teks dasar keilmuan—yang fundamental, termasuk 'Umdat al-Ahkam (Hadis), Minhaj (Fiqh Syafi'i), Ushul Fiqh karya Ibn al-Subki, dan Alfiyyah Ibn Malik (Tata Bahasa Arab).<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Ayahnya juga diriwayatkan pernah membawanya saat masih balita untuk mendapatkan berkah dari seorang wali besar Mesir, Syekh Muhammad al-Majdzub.<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup></p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Julukan "Ibn al-Kutub" (Putra Kitab-Kitab)</h3>
+                    <p>Terkait dengan masa kecilnya, muncul julukan yang kelak seolah menubuatkan takdir hidupnya: "Ibn al-Kutub" (Putra Kitab-Kitab).<sup><a href="#fn-11" title="Lihat catatan kaki 11">11</a></sup> Terdapat dua narasi mengenai asal-usul julukan ini. Riwayat populer, yang cenderung bersifat hagiografis, menyebutkan bahwa ayahnya adalah seorang pustakawan atau memiliki perpustakaan besar, dan ibunya melahirkannya tepat di antara tumpukan kitab-kitab.<sup><a href="#fn-10" title="Lihat catatan kaki 10">10</a></sup></p>
+                    <p>Namun, interpretasi yang lebih akademis adalah julukan itu muncul di kemudian hari sebagai pengakuan atas penguasaannya yang fenomenal terhadap literatur Islam dan produktivitasnya yang melampaui batas dalam menulis karya.<sup><a href="#fn-17" title="Lihat catatan kaki 17">17</a></sup> Apa pun asalnya, julukan ini menjadi elemen naratif yang kuat. Hidup As-Suyuthi dimulai di antara buku, dan warisan terbesarnya bagi peradaban adalah buku.</p>
+
+                    <h2 class="text-xl font-bold mt-8 mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">Bagian III: Formasi Intelektual: Rihlah Ilmiah dan Para Guru (Syuyukh)</h2>
+                    
+                    <h3 class="font-bold text-lg mb-2 text-primary">Memulai Studi Formal dan Jaringan Guru di Kairo</h3>
+                    <p>As-Suyuthi mencatat dalam karyanya Husnul Muhaadharah bahwa ia mulai "sibuk dengan ilmu" (belajar secara intensif dan formal) pada awal tahun 864 H.<sup><a href="#fn-11" title="Lihat catatan kaki 11">11</a></sup> Saat itu ia berusia sekitar 15 tahun<sup><a href="#fn-18" title="Lihat catatan kaki 18">18</a></sup>, telah dipersenjatai dengan hafalan Al-Quran dan matan-matan dasar. Kairo pada masa itu adalah "universitas" dunia. As-Suyuthi belajar di bawah bimbingan jaringan ulama yang sangat luas. Sumber menyebutkan ia belajar dari sekitar 150 syekh (guru) secara langsung.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Jika menghitung mereka yang memberinya ijazah (lisensi mengajar) baik secara langsung maupun in absentia, jumlahnya mencapai hampir 600 orang.<sup><a href="#fn-11" title="Lihat catatan kaki 11">11</a></sup></p>
+                    <p>Di antara ratusan gurunya, beberapa figur formatif sangat menonjol:</p>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Siraj al-Din al-Bulqini (w. 868 H):</strong> Guru utamanya dalam Fiqh Syafi'i. As-Suyuthi belajar secara intensif dengannya sampai sang guru wafat.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></li>
+                        <li><strong>Jalal al-Din al-Mahalli (w. 864 H):</strong> Seorang ahli Tafsir dan Ushul Fiqh. Meskipun Al-Mahalli wafat tepat saat As-Suyuthi memulai studi formalnya, pengaruhnya sangat besar, terutama sebagai "rekan" penulisan Tafsir al-Jalalayn di kemudian hari.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></li>
+                        <li><strong>Sharaf al-Din al-Munawi (w. 871 H):</strong> Guru penting dalam bidang Hadis dan Tafsir.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></li>
+                        <li><strong>Muhyi al-Din al-Kafayji:</strong> As-Suyuthi dilaporkan belajar dengannya selama 14 tahun, menunjukkan hubungan murid-guru yang sangat panjang dan mendalam.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></li>
+                        <li><strong>Taqi'uddin Al-Shumni Al-Hanafi:</strong> Walinya (Kamal bin Hammam) adalah seorang Hanafi, dan As-Suyuthi juga belajar Hadis dan Bahasa Arab secara mendalam dari ulama Hanafi ini.<sup><a href="#fn-9" title="Lihat catatan kaki 9">9</a></sup></li>
+                        <li><strong>Shams al-Din al-Sakhawi:</strong> Seorang ahli Hadis terkemuka dan murid utama Ibn Hajar al-'Asqalani. As-Suyuthi belajar darinya<sup><a href="#fn-12" title="Lihat catatan kaki 12">12</a></sup>, sebuah fakta yang membuat perseteruan sengit mereka di kemudian hari menjadi lebih pribadi dan pahit.</li>
+                    </ul>
+                    <p>Pelatihan lintas mazhab ini sangat signifikan. Fakta bahwa walinya<sup><a href="#fn-15" title="Lihat catatan kaki 15">15</a></sup> dan beberapa guru kuncinya (seperti Al-Shumni dan Sayf al-Din Qasim ibn Qatlubagha)<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> adalah ulama Hanafi terkemuka—sementara ia adalah seorang Syafi'i yang taat<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup>—memberinya pemahaman metodologis yang mendalam di luar batas-batas mazhabnya sendiri. Pemahaman inilah yang secara langsung menopang kepercayaan dirinya untuk mengklaim tingkatan Mujtahid Muthlaq (yuris independen) di kemudian hari.<sup><a href="#fn-22" title="Lihat catatan kaki 22">22</a></sup></p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Rihlah Ilmiah dan "Doa Zamzam"</h3>
+                    <p>Pada tahun 869 H (sekitar usia 20 tahun), As-Suyuthi melakukan Rihlah Ilmiah (perjalanan mencari ilmu) pertamanya ke luar Kairo, menuju Hijaz untuk menunaikan ibadah haji.<sup><a href="#fn-23" title="Lihat catatan kaki 23">23</a></sup> Perjalanan ini menjadi momen psikologis yang krusial dalam hidupnya. Saat berada di Mekkah, ia meminum air Zamzam dan berdoa. Doa-doanya, yang ia catat sendiri, bukanlah doa biasa. Itu adalah deklarasi ambisi intelektual yang luar biasa. Ia berdoa secara spesifik agar (1) dalam bidang Fiqh (hukum Islam), ia bisa mencapai tingkatan Imam Sirajuddin al-Bulqini, dan (2) dalam bidang Hadis, ia bisa mencapai tingkatan Al-Hafiz Ibn Hajar al-'Asqalani.<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup></p>
+                    <p>Doa ini adalah wawasan kunci untuk memahami psikologi As-Suyuthi. Ini bukanlah doa untuk kesalehan semata, tetapi sebuah doa untuk supremasi intelektual. Dia secara sadar memposisikan dirinya sebagai pewaris dua raksasa keilmuan terbesar dari generasi sebelumnya. Seluruh kariernya di kemudian hari, termasuk klaim-klaimnya yang kontroversial, dapat dipahami sebagai upayanya untuk mewujudkan ambisi yang ia tetapkan di sisi sumur Zamzam itu.</p>
+                    <p>Terkait cakupan perjalanannya, terdapat perbedaan data dalam sumber-sumber.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Perjalanan yang Terkonfirmasi:</strong> Sumber-sumber yang lebih spesifik mencatat Rihlah Hijaziyyah (perjalanan ke Hijaz) pada 869 H dan Rihlah Mishriyyah (perjalanan di Mesir) ke Damietta dan Alexandria pada 870 H.<sup><a href="#fn-23" title="Lihat catatan kaki 23">23</a></sup> Ia juga diketahui menerima ijazah dari para ulama di Halab (Aleppo), Suriah.<sup><a href="#fn-19" title="Lihat catatan kaki 19">19</a></sup></li>
+                        <li><strong>Perjalanan yang Dilaporkan:</strong> Banyak sumber biografi tradisional mendaftar perjalanan yang jauh lebih luas, seolah-olah ia telah mengelilingi dunia Islam. Daftar ini mencakup Suriah (Damaskus), Yaman, India, Maroko, Irak, dan bahkan Takrur (Mali di Afrika Barat).<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup></li>
+                    </ul>
+                    <p>Sintesis yang paling mungkin dari dua data ini adalah bahwa daftar yang lebih pendek (Hijaz, Alexandria, Suriah)<sup><a href="#fn-19" title="Lihat catatan kaki 19">19</a></sup> mewakili perjalanan fisik aktual yang ia lakukan untuk belajar. Sementara daftar yang lebih panjang (India, Maroko, dll.)<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> kemungkinan besar merujuk pada ijazah yang ia terima in-absentia dari para ulama di wilayah-wilayah jauh tersebut—sebuah praktik umum pada masa itu—atau bisa jadi merupakan pembesaran hagiografis untuk menunjukkan jangkauan keilmuannya yang mendunia.</p>
+
+                    <h2 class="text-xl font-bold mt-8 mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">Bagian IV: Karier Publik: Pengajar, Mufti, dan Administrator (866 H - 889 H)</h2>
+                    <p>Kembali di Kairo, karier As-Suyuthi meroket dengan kecepatan yang luar biasa, didorong oleh kecerdasan, pelatihan elite, dan ambisi yang tak kenal lelah.</p>
+                    
+                    <h3 class="font-bold text-lg mb-2 text-primary">Awal Karier yang Sangat Cepat</h3>
+                    <p>Pada tahun 866 H, di usia yang baru menginjak 17 tahun, ia telah mendapat izin (ijazah) untuk mengajar bahasa Arab.<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup> Pada tahun yang sama, ia menulis buku pertamanya, Sharh Al-Isti'aadha wal-Basmalah.<sup><a href="#fn-3" title="Lihat catatan kaki 3">3</a></sup> Karya ini mendapat pujian dari Syekh al-Islam Ali Aldeen Albalqeeni.<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup> Setahun kemudian, pada usia 18 tahun (sekitar 867 H), ia mulai mengajar Fiqh Syafi'i di Masjid Shaykhu, masjid yang sama tempat ayahnya dulu mengajar.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Ini adalah langkah simbolis yang kuat, menandakan ia telah mengambil jubah ayahnya.</p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Menjadi Mufti dan Posisi Puncak</h3>
+                    <p>Pencapaian puncaknya di usia muda adalah penetapannya sebagai seorang Mufti (ulama yang berwenang memberi fatwa). Ia menerima ijazah untuk mengajar dan memberi fatwa dari guru utamanya, Al-Bulqini.<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup> Sebuah sumber<sup><a href="#fn-7" title="Lihat catatan kaki 7">7</a></sup> mencatat tahun spesifik pemberian ijazah ini adalah 876 H. Ini berarti As-Suyuthi telah menjadi Mufti resmi pada usia 27 tahun—sebuah pencapaian yang sangat dini bahkan untuk standar masanya. (Sumber lain<sup><a href="#fn-22" title="Lihat catatan kaki 22">22</a></sup> menyebutkan "usia 22 tahun," namun data tahun 876 H<sup><a href="#fn-7" title="Lihat catatan kaki 7">7</a></sup> yang terikat pada seorang guru spesifik<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup> memiliki bobot historis yang lebih kuat).</p>
+                    <p>Lintasan kariernya yang cepat ini, ditambah dengan klaim-klaimnya yang berani, memicu "kedengkian" dan "kecemburuan" dari rekan-rekannya dan ulama yang lebih senior.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Ia tidak hanya sukses; ia sukses terlalu cepat dan terlalu terbuka mengenai ambisinya. Selama periode ini, ia memegang beberapa jabatan akademis paling bergengsi di Kairo. Ia menjabat sebagai guru besar Hadis di Madrasa al-Shaykhuniyya<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup>, atas rekomendasi dari walinya, Kamal al-Din ibn al-Humam.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></p>
+                    <p>Puncak karier publiknya terjadi pada tahun 1486 M (sekitar 889 H), ketika Sultan Qaitbay—penguasa Mamluk—mengangkatnya secara pribadi sebagai Syaikh (kepala) di Khanqah Baybars II.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Ini bukan sekadar posisi akademis; ini adalah jabatan administratif yang didukung negara, menempatkannya sebagai kepala sebuah pondok Sufi besar yang memiliki aset dan pengaruh. Pengangkatan oleh Sultan ini menandakan ia telah beralih dari seorang akademisi murni menjadi seorang administrator yang didukung oleh kekuasaan politik.</p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Klaim Puncak: Mujtahid dan Mujaddid</h3>
+                    <p>Dengan posisinya yang aman, As-Suyuthi secara terbuka mendeklarasikan pencapaian intelektual yang ia yakini telah ia capai. Dia memproklamirkan dirinya telah mencapai tingkatan Mujtahid Muthlaq<sup><a href="#fn-22" title="Lihat catatan kaki 22">22</a></sup>—seorang yuris independen yang memiliki kualifikasi untuk melakukan ijtihad (penalaran hukum) langsung dari Al-Quran dan Sunnah, tanpa terikat pada pandangan-pandangan dalam mazhab Syafi'i. Dia juga mengklaim dirinya sebagai Mujaddid (pembaharu) abad ke-9 atau ke-10 H.<sup><a href="#fn-3" title="Lihat catatan kaki 3">3</a></sup></p>
+                    <p>Terdapat klaim dalam satu sumber<sup><a href="#fn-22" title="Lihat catatan kaki 22">22</a></sup> bahwa ia juga mencapai posisi "ketua mahkamah agung" (Qadi al-Qudah). Klaim ini sangat diragukan dan tidak didukung oleh sumber-sumber lain dalam korpus.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Sumber-sumber tersebut dengan jelas menunjukkan bahwa ayahnya adalah seorang Qadi<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup>, tetapi karier As-Suyuthi sendiri berpusat pada pengajaran (madrasa) dan spiritualitas (khanqah), bukan yudisial (mahkamah). Sangat mungkin sumber<sup><a href="#fn-22" title="Lihat catatan kaki 22">22</a></sup> salah menafsirkan otoritas fatwa-nya yang besar sebagai otoritas yudisial formal.</p>
+
+                    <h2 class="text-xl font-bold mt-8 mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">Bagian V: Puncak Produktivitas: Analisis Karya-Karya Monumental</h2>
+                    <p>Meskipun karier publiknya sibuk dan penuh gejolak, warisan sejati As-Suyuthi dibangun di meja tulisnya. Dia adalah salah satu penulis paling produktif dalam sejarah manusia. Perkiraan jumlah karyanya sangat bervariasi: dari 300 (berdasarkan kutipan dirinya sendiri)<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup>, lebih dari 500<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup>, 600<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup>, hingga lebih dari 700 karya.<sup><a href="#fn-4" title="Lihat catatan kaki 4">4</a></sup> Sebagian besar dari karya-karya ini—yang mencakup hampir setiap disiplin ilmu Islam<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup>—ditulis selama paruh kedua hidupnya, terutama setelah ia mulai menarik diri dari kehidupan publik pada usia 40 tahun.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></p>
+                    <p>Metodologi utamanya, seperti yang dicatat oleh para analis<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup>, adalah "compiler of genius" (penyusun yang jenius) daripada seorang penulis "orisinal" dalam pengertian modern. Karyanya adalah upaya monumental untuk mensintesis, mengumpulkan, mengatur, dan melestarikan seluruh warisan intelektual Islam yang ia warisi. Metodologi inilah yang menjadi sumber dari dua hal yang berlawanan: (1) Keabadian warisannya, karena karyanya menjadi referensi standar; dan (2) Kritik utama terhadapnya pada masanya, yaitu tuduhan plagiarisme.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></p>
+                    <p>Berikut adalah analisis tematik dari karya-karya terbesarnya:</p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">1. Tafsir dan 'Ulumul Qur'an</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Tafsir al-Jalalayn:</strong> (Tafsir Dua Jalal). Ini adalah karyanya yang paling terkenal di seluruh dunia Islam.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Ini adalah proyek kolaboratif yang ia selesaikan. Karyanya dimulai oleh gurunya, Jalal al-Din al-Mahalli (w. 864 H).<sup><a href="#fn-21" title="Lihat catatan kaki 21">21</a></sup> Uniknya, Al-Mahalli memulai penulisan dari bagian kedua Al-Quran (dari Surah Al-Kahfi hingga An-Naas), ditambah Surah Al-Fatihah.<sup><a href="#fn-28" title="Lihat catatan kaki 28">28</a></sup> Setelah Al-Mahalli wafat, As-Suyuthi (Jalal yang kedua) menyelesaikan karya tersebut dengan menulis bagian pertama (dari Surah Al-Baqarah hingga akhir Surah Al-Isra').<sup><a href="#fn-28" title="Lihat catatan kaki 28">28</a></sup> Prestasi ini menjadi lebih menakjubkan karena As-Suyuthi dilaporkan menyelesaikan separuh Al-Quran ini (bagian yang bisa dibilang paling padat secara hukum) hanya dalam waktu 40 hari.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></li>
+                        <li><strong>Al-Itqan fi 'Ulum al-Qur'an:</strong> (Karya Presisi dalam Ilmu-Ilmu Al-Qur'an). Ini adalah karya ensiklopedis monumental yang merangkum seluruh disiplin ilmu-ilmu Al-Qur'an (seperti Asbab al-Nuzul, Nasikh-Mansukh, Qira'at, dll.). Hingga hari ini, karya ini dianggap sebagai salah satu teks definitif dan rujukan utama dalam bidangnya.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup></li>
+                        <li><strong>Al-Durr al-Manthur fi al-Tafsir bi al-Ma'thur:</strong> (Mutiara yang Tersebar dalam Tafsir Berbasis Riwayat). Sebuah tafsir monumental yang mengumpulkan semua riwayat (Hadis Nabi dan atsar Sahabat) yang berkaitan dengan setiap ayat Al-Quran. Ini adalah contoh sempurna dari metodologi "penyusun" yang ia gunakan.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup></li>
+                    </ul>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">2. Hadis dan 'Ulumul Hadis</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Jam' al-Jawami' (juga dikenal sebagai Al-Jami' al-Kabir):</strong> Proyek raksasa dan ambisius As-Suyuthi untuk mengumpulkan semua hadis Nabi yang ia bisa temukan.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></li>
+                        <li><strong>Al-Jami' al-Saghir:</strong> (Kumpulan Kecil). Ini adalah ringkasan dari Al-Jami' al-Kabir, yang berisi hadis-hadis pendek dan ringkas, yang membuatnya sangat populer.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup></li>
+                        <li><strong>Tadrib al-Rawi fi Sharh Taqrib al-Nawawi:</strong> (Pelatihan bagi Perawi dalam Penjelasan Taqrib al-Nawawi). Ini adalah komentar klasiknya tentang terminologi dan ilmu Hadis (Mustalah al-Hadith), yang didasarkan pada karya Imam Al-Nawawi.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></li>
+                        <li><strong>Syarh Sunan Ibnu Majah:</strong> Sebuah kitab komentar (syarah) atas salah satu dari enam kitab hadis utama, Sunan Ibnu Majah.<sup><a href="#fn-9" title="Lihat catatan kaki 9">9</a></sup></li>
+                    </ul>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">3. Fiqh (Hukum) dan Ushul Fiqh</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Al-Ashbah wa an-Nazhair:</strong> (Kesamaan dan Analogi). Sebuah karya master dalam bidang Kaidah-Kaidah Fiqh (Qawa'id Fiqh) dalam mazhab Syafi'i. Karya ini menunjukkan kemampuannya dalam melakukan abstraksi dan menemukan pola-pola universal dalam hukum Islam.<sup><a href="#fn-9" title="Lihat catatan kaki 9">9</a></sup></li>
+                        <li><strong>Al-Hawi lil Fatawa:</strong> (Kumpulan Fatwa). Sebuah koleksi besar yang berisi fatwa-fatwa dan jawaban-jawaban hukumnya atas berbagai pertanyaan yang diajukan kepadanya.<sup><a href="#fn-9" title="Lihat catatan kaki 9">9</a></sup></li>
+                    </ul>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">4. Sejarah (Tarikh) dan Bahasa (Lughah)</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Tarikh al-Khulafa':</strong> (Sejarah Para Khalifah). Sebuah karya sejarah populer yang merinci sejarah para khalifah Islam dari Abu Bakar hingga era Mamluk.<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup></li>
+                        <li><strong>Husn al-Muhadarah fi Akhbari Misra wa al-Qahira:</strong> Sebuah karya mendalam tentang sejarah Mesir dan Kairo, yang juga memuat otobiografinya.<sup><a href="#fn-15" title="Lihat catatan kaki 15">15</a></sup></li>
+                        <li><strong>Bughyat al-Wu'ah fi Tabaqat al-Lughawiyyin wa al-Nuhat:</strong> Sebuah kamus biografi yang penting bagi para ahli bahasa dan tata bahasa Arab.<sup><a href="#fn-30" title="Lihat catatan kaki 30">30</a></sup></li>
+                        <li><strong>Al-Ashbah wa an-Nazhair (dalam Nahwu):</strong> Menariknya, As-Suyuthi menggunakan judul yang sama persis dengan karya Fiqh-nya untuk sebuah buku tentang tata bahasa Arab (Nahwu).<sup><a href="#fn-9" title="Lihat catatan kaki 9">9</a></sup> Ini bukan kebetulan; ini adalah wawasan brilian tentang arsitektur intelektualnya. Ini menunjukkan bahwa ia memandang Fiqh dan Tata Bahasa bukan sebagai disiplin yang terpisah, tetapi sebagai sistem homolog yang diatur oleh prinsip-prinsip universal yang sama (analogi, preseden, pengecualian), yang semakin memperkuat fondasi bagi klaim Ijtihad-nya.</li>
+                    </ul>
+
+                    <h2 class="text-xl font-bold mt-8 mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">Bagian VI: Kontroversi, 'Uzlah, dan Periode Akhir Kehidupan (889 H - 911 H)</h2>
+                    <p>Paruh kedua kehidupan As-Suyuthi ditandai oleh dua tren yang saling terkait: produktivitas menulis yang meledak dan penarikan diri ('uzlah) secara bertahap dari kehidupan publik, yang didorong oleh konflik-konflik sengit.</p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Fase Konflik Intelektual: Perseteruan dengan Al-Sakhawi</h3>
+                    <p>Konflik paling terkenal pada masanya adalah "pertarungan pena" (battle of the pen) antara As-Suyuthi dan gurunya sendiri, Imam Shams al-Din al-Sakhawi (w. 902 H).<sup><a href="#fn-20" title="Lihat catatan kaki 20">20</a></sup> Al-Sakhawi adalah murid utama dari raksasa hadis Ibn Hajar al-'Asqalani. Pokok-pokok perselisihan mereka sangat fundamental dan pribadi<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup>:</p>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Plagiarisme:</strong> Al-Sakhawi, sebagai pewaris setia Ibn Hajar, secara terbuka menuduh As-Suyuthi telah "mencuri" (sariqah) karya-karya Ibn Hajar dan gurunya yang lain, lalu menerbitkannya atas namanya sendiri.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Ini adalah kritik langsung terhadap metodologi "penyusun" As-Suyuthi.</li>
+                        <li><strong>Klaim Ijtihad:</strong> As-Suyuthi mengklaim dirinya telah mencapai level Mujtahid.<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup> Al-Sakhawi, sebagai seorang Muhaddith tradisionalis yang sangat ketat, menolak mentah-mentah klaim ini.</li>
+                        <li><strong>Melihat Nabi saat Terjaga:</strong> As-Suyuthi menulis sebuah risalah (Tanwir Al-Halik) yang berpendapat bahwa secara spiritual mungkin bagi seseorang untuk melihat Nabi Muhammad SAW dalam keadaan terjaga. Al-Sakhawi menentang keras pandangan ini.<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup></li>
+                        <li><strong>Gaya Penulisan:</strong> As-Suyuthi mengkritik balik Al-Sakhawi, menuduhnya menggunakan "bahasa kasar" dan "cercaan" yang tidak pantas dalam buku-buku sejarahnya saat menilai ulama lain.<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup></li>
+                    </ul>
+                    <p>Perseteruan ini adalah benturan dua model keilmuan. Al-Sakhawi adalah perwujudan spesialisasi mendalam dalam Hadis (ahli Isnad, Rijal, dan 'Ilal). As-Suyuthi, di sisi lain, adalah seorang polymath generalis yang keilmuannya melintasi banyak bidang, yang menurut pendukungnya, telah melampaui Al-Sakhawi dalam Fiqh, Tafsir, dan Bahasa Arab.<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup></p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">'Uzlah (Pengasingan Diri): Sebuah Proses Dua Tahap</h3>
+                    <p>Data biografi mengenai penarikan diri As-Suyuthi pada awalnya tampak kontradiktif, namun jika disintesis, data tersebut menunjukkan proses 'uzlah yang terjadi dalam dua fase yang berbeda.</p>
+                    <p><strong>Fase 1: 'Uzlah Parsial (sekitar 889 H / 1486 M, usia 40 tahun)</strong></p>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Pemicu:</strong> Sekitar usia 40 tahun<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup>, bertepatan dengan pengangkatannya di Baybarsiyya<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> dan memuncaknya konflik intelektual (seperti dengan Al-Sakhawi)<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup>, As-Suyuthi "muak"<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> dengan "kedengkian" dan "kecemburuan" rekan-rekannya.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup></li>
+                        <li><strong>Tindakan:</strong> Ini adalah penarikan diri parsial yang bersifat pilihan. Dia secara sadar "meninggalkan fatwa"<sup><a href="#fn-24" title="Lihat catatan kaki 24">24</a></sup> dan "menghindari rekan-rekannya seolah-olah dia tidak pernah mengenal mereka".<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Dia pindah dari pusat kota ke taman al-Miqyas yang tenang di tepi Sungai Nil.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Di sinilah ia memulai fase penulisan paling produktifnya, menukar kewajiban sosial dengan waktu untuk mengarang.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Dia masih memegang jabatannya di Baybarsiyya, yang digambarkan sebagai "pensiun virtual".<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup></li>
+                    </ul>
+                    <p><strong>Fase 2: 'Uzlah Total (Pasc- 907 H / 1501 M)</strong></p>
+                    <ul class="list-disc pl-5 space-y-1 text-muted">
+                        <li><strong>Pemicu (Peristiwa Baybarsiyya):</strong> Titik balik yang mengakhiri karier publiknya secara permanen terjadi pada tahun 1501 M (907 H).<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup> Konfliknya berevolusi dari ide (Ijtihad) menjadi uang (tunjangan). Sebagai Syaikh (kepala) di Khanqah Baybars, As-Suyuthi "mencoba mengurangi tunjangan para sarjana Sufi" di kediamannya.<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup></li>
+                        <li><strong>Hasil:</strong> Keputusan administratif ini memicu "pemberontakan".<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup> Para ulama dan Sufi lainnya memprotes keras<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup>, dan situasi menjadi sangat panas hingga As-Suyuthi "hampir terbunuh" dalam insiden tersebut.<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup></li>
+                        <li><strong>Tindakan:</strong> Dia dipecat dari jabatannya.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Setelah melalui persidangan atau proses hukum, As-Suyuthi secara efektif ditempatkan di bawah tahanan rumah (house arrest).<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup> Dia dipaksa mengasingkan diri sepenuhnya di kediamannya di Pulau Raudhah (Rawḍah), dekat Kairo.<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup></li>
+                    </ul>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Kehidupan dalam Isolasi Total (1501–1505 M)</h3>
+                    <p>Empat tahun terakhir hidupnya dihabiskan dalam pengasingan total di rumahnya di Raudhah.<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup> Ini adalah 'uzlah Fase 2: total, terpaksa, dan didorong oleh motivasi zuhud (asketisme) setelah kekecewaan total pada politik dan intrik akademis.<sup><a href="#fn-8" title="Lihat catatan kaki 8">8</a></sup> Selama periode ini, ia mencapai puncak kezuhudannya. Dia menolak keras hadiah, uang, dan panggilan dari para pangeran dan bahkan Sultan Mamluk saat itu, Al-Ghawri.<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup> Dalam sebuah riwayat terkenal, ketika utusan Sultan datang membawa hadiah uang, As-Suyuthi menolaknya dan berkata kepada utusan itu: "Jangan pernah kembali kepada kami dengan hadiah, karena sesungguhnya Allah telah mengakhiri semua kebutuhan itu bagi kami.".<sup><a href="#fn-2" title="Lihat catatan kaki 2">2</a></sup></p>
+                    <p>Pengasingan diri ini, yang dimulai sebagai strategi produktivitas (Fase 1) dan berakhir sebagai keharusan politik (Fase 2), adalah kondisi yang memungkinkan lahirnya perpustakaan besar yang ia wariskan.</p>
+
+                    <h2 class="text-xl font-bold mt-8 mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">Bagian VII: Wafat dan Warisan Abadi (911 H / 1505 M)</h2>
+                    
+                    <h3 class="font-bold text-lg mb-2 text-primary">Penyakit Terakhir dan Wafat</h3>
+                    <p>Imam Jalaluddin As-Suyuthi wafat di kediamannya di Pulau Raudhah.<sup><a href="#fn-35" title="Lihat catatan kaki 35">35</a></sup> Menjelang wafat, ia ditimpa penyakit "ganas"<sup><a href="#fn-35" title="Lihat catatan kaki 35">35</a></sup>, yang digambarkan sebagai bengkak atau tumor yang parah di lengan kirinya.<sup><a href="#fn-10" title="Lihat catatan kaki 10">10</a></sup> Ia menderita sakit relatif singkat, antara tiga<sup><a href="#fn-4" title="Lihat catatan kaki 4">4</a></sup> hingga tujuh<sup><a href="#fn-10" title="Lihat catatan kaki 10">10</a></sup> hari, sebelum berpulang. Beliau menutup usianya pada malam Jumat (Kamis malam), tanggal 19 Jumadil Ula 911 H.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Tanggal ini bertepatan dengan 17 Oktober<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup> atau 18 Oktober 1505 M.<sup><a href="#fn-1" title="Lihat catatan kaki 1">1</a></sup> Ia wafat pada usia 61 tahun 10 bulan<sup><a href="#fn-10" title="Lihat catatan kaki 10">10</a></sup>, atau 62 tahun menurut perhitungan kalender Hijriyah (911 H - 849 H = 62 tahun).</p>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Pemakaman dan Tabel Kronologi</h3>
+                    <p>Pemakamannya dihadiri oleh banyak orang, menunjukkan rasa hormat yang masih dimiliki masyarakat Kairo padanya, meskipun ia telah lama mengasingkan diri.<sup><a href="#fn-35" title="Lihat catatan kaki 35">35</a></sup> Jenazahnya dishalatkan di Masjid Jami' al-Afariqi<sup><a href="#fn-4" title="Lihat catatan kaki 4">4</a></sup> dan ia dimakamkan di "Husy Qushun" di luar gerbang Bab Qarafah, Kairo.<sup><a href="#fn-10" title="Lihat catatan kaki 10">10</a></sup></p>
+                    <p>Perjalanan hidup yang padat dan kompleks ini dapat diringkas dalam tabel kronologi berikut:</p>
+                    
+                    <h4 class="font-bold text-md mt-4 mb-2">Tabel 1: Kronologi Kunci Kehidupan Imam As-Suyuthi</h4>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm text-left border border-gray-200 dark:border-gray-700 mb-6">
+                            <thead class="bg-primary/5 text-primary">
+                                <tr>
+                                    <th class="p-3 border-b border-gray-200 dark:border-gray-700">Tahun Hijriyah</th>
+                                    <th class="p-3 border-b border-gray-200 dark:border-gray-700">Tahun Masehi</th>
+                                    <th class="p-3 border-b border-gray-200 dark:border-gray-700">Usia (Perkiraan)</th>
+                                    <th class="p-3 border-b border-gray-200 dark:border-gray-700">Peristiwa Kunci</th>
+                                    <th class="p-3 border-b border-gray-200 dark:border-gray-700">Sumber Referensi</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100 dark:divide-gray-700">
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">849 H (Rajab)</td>
+                                    <td class="p-3">1445 M (Okt)</td>
+                                    <td class="p-3">0</td>
+                                    <td class="p-3">Lahir di Kairo.</td>
+                                    <td class="p-3">1</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">855 H (Safar)</td>
+                                    <td class="p-3">1451 M</td>
+                                    <td class="p-3">5 thn 7 bln</td>
+                                    <td class="p-3">Ayah wafat; menjadi yatim. Diasuh oleh Kamal bin Hammam.</td>
+                                    <td class="p-3">1</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">~857 H</td>
+                                    <td class="p-3">~1453 M</td>
+                                    <td class="p-3">8</td>
+                                    <td class="p-3">Menghafal Al-Quran.</td>
+                                    <td class="p-3">2</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">864 H</td>
+                                    <td class="p-3">1459 M</td>
+                                    <td class="p-3">15</td>
+                                    <td class="p-3">"Mulai studi formal. (Guru, Al-Mahalli, wafat)."</td>
+                                    <td class="p-3">11</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">866 H</td>
+                                    <td class="p-3">1461 M</td>
+                                    <td class="p-3">17-18</td>
+                                    <td class="p-3">Menulis buku pertama. Mulai mengajar Fiqh.</td>
+                                    <td class="p-3">1</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">869 H</td>
+                                    <td class="p-3">1464 M</td>
+                                    <td class="p-3">20</td>
+                                    <td class="p-3">Melakukan Rihlah ke Hijaz (Haji); berdoa di sumur Zamzam.</td>
+                                    <td class="p-3">6</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">876 H</td>
+                                    <td class="p-3">1471 M</td>
+                                    <td class="p-3">27</td>
+                                    <td class="p-3">Menerima Ijazah Fatwa dari Al-Bulqini.</td>
+                                    <td class="p-3">7</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">889 H</td>
+                                    <td class="p-3">1486 M</td>
+                                    <td class="p-3">40</td>
+                                    <td class="p-3">Diangkat di Khanqah Baybarsiyya. Memulai 'Uzlah Parsial (Fase 1) karena konflik.</td>
+                                    <td class="p-3">1</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">902 H</td>
+                                    <td class="p-3">1497 M</td>
+                                    <td class="p-3">53</td>
+                                    <td class="p-3">Wafatnya rival utamanya, Imam Al-Sakhawi.</td>
+                                    <td class="p-3">24</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">907 H</td>
+                                    <td class="p-3">1501 M</td>
+                                    <td class="p-3">58</td>
+                                    <td class="p-3">Peristiwa pemberontakan di Baybarsiyya; hampir terbunuh.</td>
+                                    <td class="p-3">5</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">907-911 H</td>
+                                    <td class="p-3">1501-1505 M</td>
+                                    <td class="p-3">58-62</td>
+                                    <td class="p-3">'Uzlah Total (Fase 2) di Raudhah, dimulai sebagai tahanan rumah.</td>
+                                    <td class="p-3">5</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800">
+                                    <td class="p-3">911 H (J. Ula)</td>
+                                    <td class="p-3">1505 M (Okt)</td>
+                                    <td class="p-3">62</td>
+                                    <td class="p-3">Wafat di Kairo setelah sakit singkat.</td>
+                                    <td class="p-3">1</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3 class="font-bold text-lg mb-2 text-primary">Warisan Abadi</h3>
+                    <p>Imam Jalaluddin As-Suyuthi wafat dalam keadaan terasing dari jabatan publik dan kekuasaan politik yang pernah ia pegang.<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup> Namun, ia tidak meninggalkan warisan berupa jabatan atau mazhab baru. Warisan utamanya adalah perpustakaan yang ia tulis seorang diri.</p>
+                    <p>Dalam ironi sejarah yang sempurna, As-Suyuthi pada akhirnya berhasil mewujudkan ambisi yang ia panjatkan di sumur Zamzam.<sup><a href="#fn-6" title="Lihat catatan kaki 6">6</a></sup> Meskipun ia dikalahkan dalam intrik politik di Kairo, karya-karyanya—terutama Tafsir al-Jalalayn<sup><a href="#fn-21" title="Lihat catatan kaki 21">21</a></sup>, Al-Itqan fi 'Ulum al-Qur'an<sup><a href="#fn-5" title="Lihat catatan kaki 5">5</a></sup>, dan Al-Ashbah wa an-Nazhair<sup><a href="#fn-9" title="Lihat catatan kaki 9">9</a></sup>—melampaui para pesaingnya dan melintasi batas-batas geografis. Karya-karyanya menjadi teks standar yang dipelajari di halaqah (lingkaran studi) dan universitas Islam dari Maroko hingga Indonesia selama berabad-abad setelah kematiannya, mengamankan keabadian intelektual yang sangat ia dambakan. Dia adalah perwujudan terakhir dari ulama ensiklopedis agung era pra-modern.</p>
+
+                    <div class="mt-12 pt-6 border-t border-gray-200 dark:border-gray-700">
+                        <h2 class="text-xl font-bold mb-4">Daftar Pustaka / Catatan Kaki</h2>
+                        <ol class="footnote-list list-decimal pl-5">
+                            <li id="fn-1">al-Suyuti - Wikipedia, diakses November 13, 2025, <a href="https://en.wikipedia.org/wiki/Al-Suyuti" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Al-Suyuti</a></li>
+                            <li id="fn-2">Imam Al-Suyuti: A Biography, diakses November 13, 2025, <a href="https://www.imamghazali.org/resources/suyuti-biography" target="_blank" rel="noopener">https://www.imamghazali.org/resources/suyuti-biography</a></li>
+                            <li id="fn-3">Hazrat Imam Jalal-ud-Deen Asyuti R.A - Aal-e-Qutub Aal-e-Syed Abdullah Shah Ghazi, diakses November 13, 2025, <a href="https://aalequtub.com/hazrat-imam-jalal-ud-deen-asyuti-r-a/" target="_blank" rel="noopener">https://aalequtub.com/hazrat-imam-jalal-ud-deen-asyuti-r-a/</a></li>
+                            <li id="fn-4">Biografi Imam As-Suyuti | PDF - Scribd, diakses November 13, 2025, <a href="https://id.scribd.com/document/714063973/Biografi-Imam-as-Suyuti" target="_blank" rel="noopener">https://id.scribd.com/document/714063973/Biografi-Imam-as-Suyuti</a></li>
+                            <li id="fn-5">Al-Suyūṭī | Medieval Scholar, Islamic Theologian, Historian ..., diakses November 13, 2025, <a href="https://www.britannica.com/biography/al-Suyuti" target="_blank" rel="noopener">https://www.britannica.com/biography/al-Suyuti</a></li>
+                            <li id="fn-6">Sayyidina Jalaludeen Al-Suyuti - Mazarat Misr, diakses November 13, 2025, <a href="https://mazaratmisr.org/cairo/sayyidina-jalaludeen-al-suyuti/" target="_blank" rel="noopener">https://mazaratmisr.org/cairo/sayyidina-jalaludeen-al-suyuti/</a></li>
+                            <li id="fn-7">Imām Jalāluddin Suyūţi (849-911 AH / 1445-1505 AD) - Sunnah Muakada, diakses November 13, 2025, <a href="https://sunnahmuakada.wordpress.com/2013/01/02/imam-jalaluddin-suyuti-849-911-ah-1445-1505-ad-2/" target="_blank" rel="noopener">https://sunnahmuakada.wordpress.com/2013/01/02/imam-jalaluddin-suyuti-849-911-ah-1445-1505-ad-2/</a></li>
+                            <li id="fn-8">كتاب جلال الدين السيوطي عصره وحياته وآثاره وجهوده في الدرس اللغوي - العزلة الأخيرة, diakses November 13, 2025, <a href="https://shamela.ws/book/37651/114" target="_blank" rel="noopener">https://shamela.ws/book/37651/114</a></li>
+                            <li id="fn-9">Imam Jalaliddin al-Suyuthi - CMS PKH, diakses November 13, 2025, <a href="https://cmspkh.com/ahlihadis/imam-jalaliddin-al-suyuthi/" target="_blank" rel="noopener">https://cmspkh.com/ahlihadis/imam-jalaliddin-al-suyuthi/</a></li>
+                            <li id="fn-10">Imam As-Suyuthi | PDF - Scribd, diakses November 13, 2025, <a href="https://www.scribd.com/document/772055429/IMAM-AS-SUYUTHI" target="_blank" rel="noopener">https://www.scribd.com/document/772055429/IMAM-AS-SUYUTHI</a></li>
+                            <li id="fn-11">Imaam As-Suyooti - Fatwa - إسلام ويب, diakses November 13, 2025, <a href="https://www.islamweb.net/en/fatwa/92394/imaam-as-suyooti" target="_blank" rel="noopener">https://www.islamweb.net/en/fatwa/92394/imaam-as-suyooti</a></li>
+                            <li id="fn-12">al-Suyuti Facts for Kids, diakses November 13, 2025, <a href="https://kids.kiddle.co/Al-Suyuti" target="_blank" rel="noopener">https://kids.kiddle.co/Al-Suyuti</a></li>
+                            <li id="fn-13">2. Imam al-Suyuti (His life) - Shaykh Dr Rafaqat Rashid, diakses November 13, 2025, <a href="https://drrafaqat.wordpress.com/2017/09/28/2-imam-al-suyuti-his-life/" target="_blank" rel="noopener">https://drrafaqat.wordpress.com/2017/09/28/2-imam-al-suyuti-his-life/</a></li>
+                            <li id="fn-14">The Life of Imam al-Suyuti | EMAANLIBRARY, diakses November 13, 2025, <a href="https://www.emaanlibrary.com/wp-content/uploads/2023/07/The-Life-of-Imam-al-Suyuti.pdf" target="_blank" rel="noopener">https://www.emaanlibrary.com/wp-content/uploads/2023/07/The-Life-of-Imam-al-Suyuti.pdf</a></li>
+                            <li id="fn-15">Imam As-Suyuthi rahimahullah (w. 911 H) - Abah Aisya - WordPress.com, diakses November 13, 2025, <a href="https://abahaisya.wordpress.com/2015/08/22/biografi-imam-as-suyuthi-rahimahullah/" target="_blank" rel="noopener">https://abahaisya.wordpress.com/2015/08/22/biografi-imam-as-suyuthi-rahimahullah/</a></li>
+                            <li id="fn-16">Al-IMAM JALALAL-DIN AL-SUYUTI [849H-911H] - UM Journal, diakses November 13, 2025, <a href="https://ejournal.um.edu.my/index.php/JUD/article/download/3759/1675/9583" target="_blank" rel="noopener">https://ejournal.um.edu.my/index.php/JUD/article/download/3759/1675/9583</a></li>
+                            <li id="fn-17">Jalal al-Din al-Suyuti (d. 1505) on the Martyrdom of al-Husayn b. Ali (d. 680) | Ballandalus, diakses November 13, 2025, <a href="https://ballandalus.wordpress.com/2014/11/01/jalal-al-din-al-suyuti-d-1505-on-the-martyrdom-of-al-husayn-b-ali-d-680/" target="_blank" rel="noopener">https://ballandalus.wordpress.com/2014/11/01/jalal-al-din-al-suyuti-d-1505-on-the-martyrdom-of-al-husayn-b-ali-d-680/</a></li>
+                            <li id="fn-18">Imam Jalāluddīn al-Suyūtī - A Brief Biography - Islamic Gateway, diakses November 13, 2025, <a href="https://islamicgateway.co.uk/imam-jalaluddin-al-suyuti-a-brief-biography/" target="_blank" rel="noopener">https://islamicgateway.co.uk/imam-jalaluddin-al-suyuti-a-brief-biography/</a></li>
+                            <li id="fn-19">Imam al-Suyuti's Teachers - nur.nu, diakses November 13, 2025, <a href="https://nur.nu/damas/Bios/bio_suyuti-teachers.html" target="_blank" rel="noopener">https://nur.nu/damas/Bios/bio_suyuti-teachers.html</a></li>
+                            <li id="fn-20">Imam al-Suyuti by G. F: Haddad - Damas - Damascus, diakses November 13, 2025, <a href="https://damas-original.nur.nu/Texter/bionotes/bio_suyuti-gfh.html" target="_blank" rel="noopener">https://damas-original.nur.nu/Texter/bionotes/bio_suyuti-gfh.html</a></li>
+                            <li id="fn-21">Tafsir al-Jalalayn - Wikipedia, diakses November 13, 2025, <a href="https://en.wikipedia.org/wiki/Tafsir_al-Jalalayn" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Tafsir_al-Jalalayn</a></li>
+                            <li id="fn-22">AS-SUYUTHI; CERDIK CENDIKIA MULTI-FAN KEISLAMAN ..., diakses November 13, 2025, <a href="https://cssmora.org/as-suyuthi-cerdik-cendikia-multi-fan-keislaman/" target="_blank" rel="noopener">https://cssmora.org/as-suyuthi-cerdik-cendikia-multi-fan-keislaman/</a></li>
+                            <li id="fn-23">العالم الموسوعي: جلال الدين السيوطي - الرابطة المحمدية للعلماء, diakses November 13, 2025, <a href="https://www.arrabita.ma/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D8%B9%D9%8A-%D8%AC%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D8%B7%D9%8A/" target="_blank" rel="noopener">https...</a></li>
+                            <li id="fn-24">The Battle of the Pen between Imam As-Sakhawi [902H] & Imam As-Suyuti [911H], diakses November 13, 2025, <a href="https://www.abuaaliyah.com/2016/12/22/the-battle-of-the-pen-between-imam-as-sakhawi-902-imam-as-suyuti-911h/" target="_blank" rel="noopener">https://www.abuaaliyah.com/2016/12/22/the-battle-of-the-pen-between-imam-as-sakhawi-902-imam-as-suyuti-911h/</a></li>
+                            <li id="fn-25">Biografi Imam Suyuthi: Ulama Produktif dengan 600 Karya - Tebuireng Online, diakses November 13, 2025, <a href="https://tebuireng.online/biografi-imam-suyuthi-ulama-produktif-dengan-600-karya/" target="_blank" rel="noopener">https://tebuireng.online/biografi-imam-suyuthi-ulama-produktif-dengan-600-karya/</a></li>
+                            <li id="fn-26">Category:Books by al-Suyuti - Wikipedia, diakses November 13, 2025, <a href="https://en.wikipedia.org/wiki/Category:Books_by_al-Suyuti" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Category:Books_by_al-Suyuti</a></li>
+                            <li id="fn-27">T Tafsīr al-Ja alālay yn - Altafsir.com, diakses November 13, 2025, <a href="https://www.altafsir.com/Books/Al_Jalalain_Eng.pdf" target="_blank" rel="noopener">https://www.altafsir.com/Books/Al_Jalalain_Eng.pdf</a></li>
+                            <li id="fn-28">Metodologi Tafsir Jalalain | Universitas Islam Negeri Syarif Hidayatullah Jakarta Website Resmi, diakses November 13, 2025, <a href="https://www.uinjkt.ac.id/id/230750-2/" target="_blank" rel="noopener">https://www.uinjkt.ac.id/id/230750-2/</a></li>
+                            <li id="fn-29">Tafsir al-Jalalayn - Buruj Academy, diakses November 13, 2025, <a href="https://burujacademy.com/tafsir-al-jalalayn/" target="_blank" rel="noopener">https://burujacademy.com/tafsir-al-jalalayn/</a></li>
+                            <li id="fn-30">كتب مؤلفات جلال الدين السيوطي - مكتبة نور, diakses November 13, 2025, <a href="https://www.noor-book.com/tag/%D9%85%D8%A4%D9%84%D9%81%D8%A7%D8%AA-%D8%AC%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D8%B7%D9%8A" target="_blank" rel="noopener">https...</a></li>
+                            <li id="fn-31">Books of Imam Al-Suyuti – Damas Cultural Society, diakses November 13, 2025, <a href="https://damas.nur.nu/11304/book/al-suyuti_books" target="_blank" rel="noopener">https://damas.nur.nu/11304/book/al-suyuti_books</a></li>
+                            <li id="fn-32">الجلال السيوطي - المكتبة الشاملة, diakses November 13, 2025, <a href="https://shamela.ws/author/7" target="_blank" rel="noopener">https://shamela.ws/author/7</a></li>
+                            <li id="fn-33">Daftar kitab Imam Al-Suyuthi - Perpustakaan Islam Digital, diakses November 13, 2025, <a href="https://perpustakaanislamdigital.com/index.php/fp/kitab/1145" target="_blank" rel="noopener">https://perpustakaanislamdigital.com/index.php/fp/kitab/1145</a></li>
+                            <li id="fn-34">Popular Imam Suyuti Books - Goodreads, diakses November 13, 2025, <a href="https://www.goodreads.com/shelf/show/imam-suyuti" target="_blank" rel="noopener">https://www.goodreads.com/shelf/show/imam-suyuti</a></li>
+                            <li id="fn-35">Biografi Singkat Imam As-Suyuthi - Gampong Jeulingke - Pemko Banda Aceh, diakses November 13, 2025, <a href="https://jeulingke-gp.bandaacehkota.go.id/2020/11/04/biografi-singkat-imam-as-suyuthi/" target="_blank" rel="noopener">https://jeulingke-gp.bandaacehkota.go.id/2020/11/04/biografi-singkat-imam-as-suyuthi/</a></li>
+                        </ol>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 pt-16 pb-8 transition-colors duration-300">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-2 space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20">
+                            <i class="fa-solid fa-book-quran text-lg"></i>
+                        </div>
+                        <span class="font-bold text-xl tracking-tight">Asbabun Nuzul</span>
+                    </div>
+                    <p class="text-muted leading-relaxed max-w-sm">
+                        Platform digital komprehensif untuk memahami konteks turunnya ayat-ayat suci Al-Qur'an dengan referensi terpercaya.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-50 dark:bg-gray-800 flex items-center justify-center text-muted hover:bg-emerald-500 hover:text-white transition-all duration-300"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-50 dark:bg-gray-800 flex items-center justify-center text-muted hover:bg-blue-500 hover:text-white transition-all duration-300"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-50 dark:bg-gray-800 flex items-center justify-center text-muted hover:bg-pink-500 hover:text-white transition-all duration-300"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-text">Navigasi</h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-muted hover:text-primary transition-colors">Beranda</a></li>
+                        <li><a href="fitur.html" class="text-muted hover:text-primary transition-colors">Fitur</a></li>
+                        <li><a href="biografi.html" class="text-primary font-medium transition-colors">Biografi</a></li>
+                        <li><a href="privacy.html" class="text-muted hover:text-primary transition-colors">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-text">Dukungan</h4>
+                    <p class="text-muted mb-4 text-sm">Bantu kami mengembangkan platform ini.</p>
+                    <a href="https://trakteer.id/duniadalamberita/tip" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-[#be1e2d] hover:bg-[#a01825] text-white rounded-xl font-medium transition-all w-full justify-center shadow-lg shadow-red-500/20">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Traktir Kopi</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-100 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted">
+                <p>&copy; 2026 Asbabun Nuzul Digital. All rights reserved.</p>
+                <div class="flex gap-6 flex-wrap justify-center">
+                    <a href="privacy.html" class="hover:text-primary transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-primary transition-colors">Terms of Use</a>
+                    <a href="disclaimer.html" class="hover:text-primary transition-colors">Disclaimer</a>
+                    <a href="cookies.html" class="hover:text-primary transition-colors">Cookies Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

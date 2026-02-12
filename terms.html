@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syarat Penggunaan - Asbabun Nuzul Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: 'var(--primary-color)',
+                        secondary: 'var(--secondary-color)',
+                        background: 'var(--bg-color)',
+                        surface: 'var(--card-bg)',
+                        text: 'var(--text-color)',
+                        muted: 'var(--text-muted)'
+                    },
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-text transition-colors duration-300 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800" id="navbar">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20 group-hover:shadow-emerald-500/30 transition-all duration-300">
+                        <i class="fa-solid fa-book-quran text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-lg leading-tight bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-500">
+                            Asbabun Nuzul
+                        </h1>
+                        <p class="text-[10px] text-muted font-medium tracking-wider uppercase">Digital Encyclopedia</p>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Beranda</a>
+                    <a href="fitur.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Fitur</a>
+                    <a href="biografi.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Biografi</a>
+                    <a href="privacy.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary transition-colors">Privasi</a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <button id="theme-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon text-sm" id="theme-icon"></i>
+                    </button>
+                    <button id="mobile-menu-btn" class="md:hidden w-9 h-9 rounded-lg flex items-center justify-center text-muted hover:bg-gray-100 dark:hover:bg-gray-800 transition-all">
+                        <i class="fa-solid fa-bars text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-4 py-4 flex flex-col gap-2">
+                <a href="index.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Beranda</a>
+                <a href="fitur.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Fitur</a>
+                <a href="biografi.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Biografi</a>
+                <a href="privacy.html" class="px-4 py-3 rounded-lg text-sm font-medium text-muted hover:bg-gray-50 dark:hover:bg-gray-800">Kebijakan Privasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 pb-16 min-h-screen">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="bg-surface border border-gray-100 dark:border-gray-800 rounded-2xl p-8 md:p-12 shadow-sm">
+                
+                <h1 class="text-3xl font-bold mb-2 text-primary">Syarat Penggunaan & Etika Diskusi</h1>
+                <p class="text-muted mb-8 text-sm">Terakhir Diperbarui: 27 Januari 2026</p>
+
+                <div class="p-4 mb-8 bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-500 rounded-r-lg">
+                    <p class="text-sm text-yellow-800 dark:text-yellow-200 font-medium">
+                        <strong>PENTING:</strong> Dengan mengakses website ini, Anda dianggap menyetujui seluruh ketentuan di bawah ini.
+                    </p>
+                </div>
+
+                <div class="space-y-8 text-text leading-relaxed">
+                    <section>
+                        <h2 class="text-xl font-bold mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">A. HAK KEKAYAAN INTELEKTUAL</h2>
+                        
+                        <h3 class="font-bold text-lg mb-2 mt-4 text-primary">1. Konten Teks (Public Domain)</h3>
+                        <p class="text-muted mb-4">Materi teks Arab Al-Qur'an dan riwayat Asbabun Nuzul adalah milik publik (public domain). Anda diperbolehkan mengutipnya untuk keperluan ibadah, dakwah, atau pendidikan.</p>
+
+                        <h3 class="font-bold text-lg mb-2 mt-4 text-primary">2. Kode Sumber & Database (Closed Source)</h3>
+                        <p class="text-muted mb-4">Seluruh infrastruktur teknis (JavaScript, JSON Database, Algoritma Pencarian, Desain UI/UX) adalah <strong>PROPERTI INTELEKTUAL TERTUTUP</strong> milik Pengembang.</p>
+                        
+                        <div class="bg-red-50 dark:bg-red-900/10 p-4 rounded-xl border border-red-100 dark:border-red-900/30">
+                            <strong class="block text-red-600 dark:text-red-400 mb-2"><i class="fa-solid fa-ban mr-2"></i> LARANGAN KERAS:</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-sm text-muted">
+                                <li><strong>Scraping/Crawling:</strong> Mengambil data otomatis dalam jumlah besar.</li>
+                                <li><strong>Reverse Engineering:</strong> Membongkar kode sumber (obfuscated code).</li>
+                                <li><strong>Plagiarisme/Cloning:</strong> Menyalin desain untuk situs komersial lain.</li>
+                            </ul>
+                            <p class="text-xs mt-3 text-red-600 dark:text-red-400 font-semibold">Pelanggaran akan diproses sesuai UU Hak Cipta & UU ITE.</p>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-bold mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">B. STANDAR ETIKA DISKUSI</h2>
+                        <p class="mb-4 text-muted">Kami menuntut objektivitas tinggi dalam fitur diskusi (Giscus).</p>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-gray-50 dark:bg-gray-800 p-5 rounded-xl">
+                                <h4 class="font-bold text-red-500 mb-2"><i class="fa-solid fa-gavel mr-2"></i>Pelanggaran Berat</h4>
+                                <p class="text-xs font-bold uppercase tracking-wider text-muted mb-3">Sanksi: Ban Permanen</p>
+                                <ul class="text-sm list-disc pl-4 space-y-1 text-muted">
+                                    <li>Promosi Judi Online (Judol).</li>
+                                    <li>Konten Pornografi/Asusila.</li>
+                                    <li>Spam Komersial.</li>
+                                    <li>Hate Speech (SARA) & Ancaman.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-gray-50 dark:bg-gray-800 p-5 rounded-xl">
+                                <h4 class="font-bold text-orange-500 mb-2"><i class="fa-solid fa-volume-mute mr-2"></i>Pelanggaran Etika</h4>
+                                <p class="text-xs font-bold uppercase tracking-wider text-muted mb-3">Sanksi: Mute 1 Bulan</p>
+                                <ul class="text-sm list-disc pl-4 space-y-1 text-muted">
+                                    <li>Out of Topic (OOT).</li>
+                                    <li>Debat Kusir / Keras Kepala.</li>
+                                    <li>Subjektivitas Tanpa Dalil.</li>
+                                    <li>Serangan Personal (Ad Hominem).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-bold mb-4 border-b border-gray-100 dark:border-gray-700 pb-2">D. KONTAK & DUKUNGAN</h2>
+                        <p class="text-muted mb-4">Untuk pelaporan pelanggaran atau banding sanksi:</p>
+                        <a href="https://trakteer.id/duniadalamberita/tip" class="text-primary font-bold hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> Hubungi via Trakteer
+                        </a>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 py-8 text-center">
+        <div class="flex justify-center gap-6 text-sm font-medium mb-4">
+            <a href="privacy.html" class="text-muted hover:text-primary">Privacy</a>
+            <a href="terms.html" class="text-primary hover:underline">Terms</a>
+            <a href="disclaimer.html" class="text-muted hover:text-primary">Disclaimer</a>
+            <a href="cookies.html" class="text-muted hover:text-primary">Cookies</a>
+        </div>
+        <p class="text-muted text-xs">&copy; 2026 Asbabun Nuzul Digital.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
